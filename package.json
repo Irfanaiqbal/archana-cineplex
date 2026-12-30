@@ -1,0 +1,32 @@
+{
+  "name": "archana",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "next build --webpack",
+    "test": "node --import tsx test.ts"
+  },
+  "dependencies": {
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0",
+    "@react-three/fiber": "^9.4.0",
+    "@react-three/drei": "^10.7.0",
+    "lucide-react": "^0.555.0",
+    "@fontsource-variable/dm-sans": "latest",
+    "@fontsource-variable/noto-sans-malayalam": "latest",
+    "@fontsource/bodoni-moda": "latest",
+    "react-zoom-pan-pinch": "^3.7.0",
+    "motion": "^12.23.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.0",
+    "@types/react": "^19",
+    "@types/node": "^24",
+    "@types/react-dom": "^19",
+    "tsx": "latest",
+    "prettier": "latest"
+  }
+}

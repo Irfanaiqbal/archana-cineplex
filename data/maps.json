@@ -1,0 +1,3186 @@
+{
+  "venue": "Archana Cineplex, Payyanur",
+  "observedDate": "2026-12-30",
+  "showDate": "2026-12-31",
+  "source": "BookMyShow visible public booking maps",
+  "orientation": "rear row A is top; screen is bottom; columns increase left to right as seen on the booking map",
+  "note": "Seat positions are transcribed from the displayed booking maps, including sold seats, excluding non-seat gaps. This is not a measured floor plan, licensed capacity, or current inventory. Screen 2 and 3 numbering is inferred by comparing relative hall sizes to advertising listings.",
+  "screens": [
+    {
+      "screen": 1,
+      "format": "4K Dolby Atmos",
+      "mapping": "format matched",
+      "gridColumns": 26,
+      "rows": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": "26",
+              "column": 1
+            },
+            {
+              "number": "25",
+              "column": 2
+            },
+            {
+              "number": "24",
+              "column": 3
+            },
+            {
+              "number": "23",
+              "column": 4
+            },
+            {
+              "number": "22",
+              "column": 5
+            },
+            {
+              "number": "21",
+              "column": 6
+            },
+            {
+              "number": "20",
+              "column": 7
+            },
+            {
+              "number": "19",
+              "column": 8
+            },
+            {
+              "number": "18",
+              "column": 9
+            },
+            {
+              "number": "17",
+              "column": 10
+            },
+            {
+              "number": "16",
+              "column": 11
+            },
+            {
+              "number": "15",
+              "column": 12
+            },
+            {
+              "number": "14",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "12",
+              "column": 15
+            },
+            {
+              "number": "11",
+              "column": 16
+            },
+            {
+              "number": "10",
+              "column": 17
+            },
+            {
+              "number": "09",
+              "column": 18
+            },
+            {
+              "number": "08",
+              "column": 19
+            },
+            {
+              "number": "07",
+              "column": 20
+            },
+            {
+              "number": "06",
+              "column": 21
+            },
+            {
+              "number": "05",
+              "column": 22
+            },
+            {
+              "number": "04",
+              "column": 23
+            },
+            {
+              "number": "03",
+              "column": 24
+            },
+            {
+              "number": "02",
+              "column": 25
+            },
+            {
+              "number": "01",
+              "column": 26
+            }
+          ]
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": "18",
+              "column": 2
+            },
+            {
+              "number": "17",
+              "column": 3
+            },
+            {
+              "number": "16",
+              "column": 4
+            },
+            {
+              "number": "15",
+              "column": 5
+            },
+            {
+              "number": "14",
+              "column": 6
+            },
+            {
+              "number": "13",
+              "column": 8
+            },
+            {
+              "number": "12",
+              "column": 9
+            },
+            {
+              "number": "11",
+              "column": 10
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": "18",
+              "column": 2
+            },
+            {
+              "number": "17",
+              "column": 3
+            },
+            {
+              "number": "16",
+              "column": 4
+            },
+            {
+              "number": "15",
+              "column": 5
+            },
+            {
+              "number": "14",
+              "column": 6
+            },
+            {
+              "number": "13",
+              "column": 8
+            },
+            {
+              "number": "12",
+              "column": 9
+            },
+            {
+              "number": "11",
+              "column": 10
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": "18",
+              "column": 2
+            },
+            {
+              "number": "17",
+              "column": 3
+            },
+            {
+              "number": "16",
+              "column": 4
+            },
+            {
+              "number": "15",
+              "column": 5
+            },
+            {
+              "number": "14",
+              "column": 6
+            },
+            {
+              "number": "13",
+              "column": 8
+            },
+            {
+              "number": "12",
+              "column": 9
+            },
+            {
+              "number": "11",
+              "column": 10
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "I",
+          "seats": [
+            {
+              "number": "10",
+              "column": 2
+            },
+            {
+              "number": "09",
+              "column": 3
+            },
+            {
+              "number": "08",
+              "column": 4
+            },
+            {
+              "number": "07",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "J",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "K",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "L",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "M",
+          "seats": [
+            {
+              "number": "22",
+              "column": 2
+            },
+            {
+              "number": "21",
+              "column": 3
+            },
+            {
+              "number": "20",
+              "column": 4
+            },
+            {
+              "number": "19",
+              "column": 5
+            },
+            {
+              "number": "18",
+              "column": 6
+            },
+            {
+              "number": "17",
+              "column": 8
+            },
+            {
+              "number": "16",
+              "column": 9
+            },
+            {
+              "number": "15",
+              "column": 10
+            },
+            {
+              "number": "14",
+              "column": 11
+            },
+            {
+              "number": "13",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "10",
+              "column": 15
+            },
+            {
+              "number": "09",
+              "column": 16
+            },
+            {
+              "number": "08",
+              "column": 17
+            },
+            {
+              "number": "07",
+              "column": 18
+            },
+            {
+              "number": "06",
+              "column": 19
+            },
+            {
+              "number": "05",
+              "column": 21
+            },
+            {
+              "number": "04",
+              "column": 22
+            },
+            {
+              "number": "03",
+              "column": 23
+            },
+            {
+              "number": "02",
+              "column": 24
+            },
+            {
+              "number": "01",
+              "column": 25
+            }
+          ]
+        },
+        {
+          "row": "N",
+          "seats": [
+            {
+              "number": "12",
+              "column": 8
+            },
+            {
+              "number": "11",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "08",
+              "column": 12
+            },
+            {
+              "number": "07",
+              "column": 13
+            },
+            {
+              "number": "06",
+              "column": 14
+            },
+            {
+              "number": "05",
+              "column": 15
+            },
+            {
+              "number": "04",
+              "column": 16
+            },
+            {
+              "number": "03",
+              "column": 17
+            },
+            {
+              "number": "02",
+              "column": 18
+            },
+            {
+              "number": "01",
+              "column": 19
+            }
+          ]
+        }
+      ],
+      "source": "https://in.bookmyshow.com/movies/payyanur/seat-layout/ET00524933/ACPR/21391/20261231",
+      "displayedSeatCount": 278
+    },
+    {
+      "screen": 2,
+      "format": "2K RGB Laser",
+      "mapping": "inferred from larger directory capacity; confirm screen number with venue",
+      "gridColumns": 20,
+      "rows": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 10
+            },
+            {
+              "number": "11",
+              "column": 11
+            },
+            {
+              "number": "12",
+              "column": 12
+            },
+            {
+              "number": "13",
+              "column": 13
+            },
+            {
+              "number": "14",
+              "column": 14
+            },
+            {
+              "number": "15",
+              "column": 15
+            },
+            {
+              "number": "16",
+              "column": 16
+            },
+            {
+              "number": "17",
+              "column": 17
+            },
+            {
+              "number": "18",
+              "column": 18
+            },
+            {
+              "number": "19",
+              "column": 19
+            },
+            {
+              "number": "20",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": "01",
+              "column": 2
+            },
+            {
+              "number": "02",
+              "column": 3
+            },
+            {
+              "number": "03",
+              "column": 4
+            },
+            {
+              "number": "04",
+              "column": 5
+            },
+            {
+              "number": "05",
+              "column": 6
+            },
+            {
+              "number": "06",
+              "column": 7
+            },
+            {
+              "number": "07",
+              "column": 8
+            },
+            {
+              "number": "08",
+              "column": 9
+            },
+            {
+              "number": "09",
+              "column": 12
+            },
+            {
+              "number": "10",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "12",
+              "column": 15
+            },
+            {
+              "number": "13",
+              "column": 16
+            },
+            {
+              "number": "14",
+              "column": 17
+            },
+            {
+              "number": "15",
+              "column": 18
+            },
+            {
+              "number": "16",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "I",
+          "seats": [
+            {
+              "number": "01",
+              "column": 2
+            },
+            {
+              "number": "02",
+              "column": 3
+            },
+            {
+              "number": "03",
+              "column": 4
+            },
+            {
+              "number": "04",
+              "column": 5
+            },
+            {
+              "number": "05",
+              "column": 6
+            },
+            {
+              "number": "06",
+              "column": 7
+            },
+            {
+              "number": "07",
+              "column": 8
+            },
+            {
+              "number": "08",
+              "column": 9
+            },
+            {
+              "number": "09",
+              "column": 12
+            },
+            {
+              "number": "10",
+              "column": 13
+            },
+            {
+              "number": "11",
+              "column": 14
+            },
+            {
+              "number": "12",
+              "column": 15
+            },
+            {
+              "number": "13",
+              "column": 16
+            },
+            {
+              "number": "14",
+              "column": 17
+            },
+            {
+              "number": "15",
+              "column": 18
+            },
+            {
+              "number": "16",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "J",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        },
+        {
+          "row": "K",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            },
+            {
+              "number": "17",
+              "column": 19
+            },
+            {
+              "number": "18",
+              "column": 20
+            }
+          ]
+        }
+      ],
+      "source": "https://in.bookmyshow.com/movies/payyanur/seat-layout/ET00518849/ACPR/21400/20261231",
+      "displayedSeatCount": 196
+    },
+    {
+      "screen": 3,
+      "format": "2K RGB Laser",
+      "mapping": "inferred from smaller directory capacity; confirm screen number with venue",
+      "gridColumns": 15,
+      "rows": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 10
+            },
+            {
+              "number": "11",
+              "column": 11
+            },
+            {
+              "number": "12",
+              "column": 12
+            },
+            {
+              "number": "13",
+              "column": 13
+            },
+            {
+              "number": "14",
+              "column": 14
+            },
+            {
+              "number": "15",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "I",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            }
+          ]
+        },
+        {
+          "row": "J",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 10
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            }
+          ]
+        }
+      ],
+      "source": "https://in.bookmyshow.com/movies/payyanur/seat-layout/ET00526289/ACPR/21395/20261231",
+      "displayedSeatCount": 131
+    },
+    {
+      "screen": 4,
+      "format": "2K Dolby 7.1",
+      "mapping": "format matched",
+      "gridColumns": 19,
+      "rows": [
+        {
+          "row": "A",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 10
+            }
+          ]
+        },
+        {
+          "row": "B",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            }
+          ]
+        },
+        {
+          "row": "C",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "11",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "14",
+              "column": 15
+            },
+            {
+              "number": "15",
+              "column": 16
+            },
+            {
+              "number": "16",
+              "column": 17
+            },
+            {
+              "number": "17",
+              "column": 18
+            },
+            {
+              "number": "18",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "D",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "11",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "14",
+              "column": 15
+            },
+            {
+              "number": "15",
+              "column": 16
+            },
+            {
+              "number": "16",
+              "column": 17
+            },
+            {
+              "number": "17",
+              "column": 18
+            },
+            {
+              "number": "18",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "E",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "11",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "14",
+              "column": 15
+            },
+            {
+              "number": "15",
+              "column": 16
+            },
+            {
+              "number": "16",
+              "column": 17
+            },
+            {
+              "number": "17",
+              "column": 18
+            },
+            {
+              "number": "18",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "F",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "11",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "14",
+              "column": 15
+            },
+            {
+              "number": "15",
+              "column": 16
+            },
+            {
+              "number": "16",
+              "column": 17
+            },
+            {
+              "number": "17",
+              "column": 18
+            },
+            {
+              "number": "18",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "G",
+          "seats": [
+            {
+              "number": "01",
+              "column": 1
+            },
+            {
+              "number": "02",
+              "column": 2
+            },
+            {
+              "number": "03",
+              "column": 3
+            },
+            {
+              "number": "04",
+              "column": 4
+            },
+            {
+              "number": "05",
+              "column": 5
+            },
+            {
+              "number": "06",
+              "column": 6
+            },
+            {
+              "number": "07",
+              "column": 7
+            },
+            {
+              "number": "08",
+              "column": 8
+            },
+            {
+              "number": "09",
+              "column": 9
+            },
+            {
+              "number": "10",
+              "column": 11
+            },
+            {
+              "number": "11",
+              "column": 12
+            },
+            {
+              "number": "12",
+              "column": 13
+            },
+            {
+              "number": "13",
+              "column": 14
+            },
+            {
+              "number": "14",
+              "column": 15
+            },
+            {
+              "number": "15",
+              "column": 16
+            },
+            {
+              "number": "16",
+              "column": 17
+            },
+            {
+              "number": "17",
+              "column": 18
+            },
+            {
+              "number": "18",
+              "column": 19
+            }
+          ]
+        },
+        {
+          "row": "H",
+          "seats": [
+            {
+              "number": "01",
+              "column": 2
+            },
+            {
+              "number": "02",
+              "column": 3
+            },
+            {
+              "number": "03",
+              "column": 4
+            },
+            {
+              "number": "04",
+              "column": 5
+            },
+            {
+              "number": "05",
+              "column": 6
+            },
+            {
+              "number": "06",
+              "column": 7
+            },
+            {
+              "number": "07",
+              "column": 8
+            },
+            {
+              "number": "08",
+              "column": 9
+            },
+            {
+              "number": "09",
+              "column": 11
+            },
+            {
+              "number": "10",
+              "column": 12
+            },
+            {
+              "number": "11",
+              "column": 13
+            },
+            {
+              "number": "12",
+              "column": 14
+            },
+            {
+              "number": "13",
+              "column": 15
+            },
+            {
+              "number": "14",
+              "column": 16
+            },
+            {
+              "number": "15",
+              "column": 17
+            },
+            {
+              "number": "16",
+              "column": 18
+            }
+          ]
+        }
+      ],
+      "source": "https://in.bookmyshow.com/movies/payyanur/seat-layout/ET00524933/ACPR/21407/20261231",
+      "displayedSeatCount": 125
+    }
+  ],
+  "displayedTotal": 730
+}
